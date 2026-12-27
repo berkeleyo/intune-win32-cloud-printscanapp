@@ -78,7 +78,7 @@ flowchart LR
 
 ---
 
-##  Objectives & non‑objectives
+## Objectives & non‑objectives
 
 - **Do:** provide redacted templates and validation steps; test in a non-production ring before rollout.  
 - **Don’t:** include real tenant data, secrets, or organization identifiers.
