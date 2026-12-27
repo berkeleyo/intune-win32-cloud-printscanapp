@@ -3,7 +3,7 @@
 ![Redaction](https://img.shields.io/badge/REDACTED-no%20secrets%20or%20tenant%20data-brightgreen)  
 **Status:** Reference templates • **Last updated:** 2025-10-19
 
-> **Redaction notice:** This repository contains **fully redacted** implementation notes. All organization names, tenant identifiers, IPs, hostnames, subscription IDs, and user info have been intentionally removed. No secrets are present. 
+> **Redaction notice:** This repository contains **fully redacted** implementation notes. All organization names, tenant identifiers, IPs, hostnames, subscription IDs, and user info have been intentionally removed. No secrets are present.
 
 ---
 
