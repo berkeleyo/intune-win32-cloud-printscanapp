@@ -1,30 +1,30 @@
-# 🚀 Intune Win32 App Deployment — Kyocera Cloud Print & Scan (Redacted)
+# Intune Win32 App Deployment — Kyocera Cloud Print & Scan (Redacted)
 
 ![Redaction](https://img.shields.io/badge/REDACTED-no%20secrets%20or%20tenant%20data-brightgreen)  
-**Status:** Production-ready templates • **Last updated:** 2025-10-19
+**Status:** Reference templates • **Last updated:** 2025-10-19
 
-> **Redaction notice:** This repository contains **fully redacted** implementation notes. All organization names, tenant identifiers, IPs, hostnames, subscription IDs, and user info have been intentionally removed. No secrets are present. ✅
+> **Redaction notice:** This repository contains **fully redacted** implementation notes. All organization names, tenant identifiers, IPs, hostnames, subscription IDs, and user info have been intentionally removed. No secrets are present. 
 
 ---
 
-## ✨ What is this?
-A clean, enterprise-grade reference implementation for deploying a **third‑party desktop application** (e.g., *Kyocera Cloud Print & Scan*) as a **Win32 line-of-business app** via **Microsoft Intune**.  
+## What is this?
+Reference guidance for deploying a **third‑party desktop application** (e.g., *Kyocera Cloud Print & Scan*) as a **Win32 line-of-business app** via **Microsoft Intune**.  
 The guide uses **marker‑file detection** as the primary method and provides **fallback detection by file version**. Example commands reflect a randomized product version (**v1.14.28321.0**) to avoid publishing real environment details.
 
 ---
 
-## 🧭 Lifecycle at a glance
+## Lifecycle at a glance
 
-- 🧱 **Package**: Prepare installer + scripts → wrap with *IntuneWinAppUtil*  
-- 🧪 **Detect**: Marker-file presence (primary) + app binary version (fallback)  
-- 🔐 **Secure**: No creds in scripts, least-privileged roles, conditional assignments  
+- **Package**: Prepare installer + scripts → wrap with *IntuneWinAppUtil*  
+- **Detect**: Marker-file presence (primary) + app binary version (fallback)  
+- **Secure**: No creds in scripts, least-privileged roles, conditional assignments  
 - 🚚 **Deliver**: Upload to Intune → Configure app metadata → Assign to pilot → Rollout  
 - 📈 **Observe**: Monitor device install status, failures, and detection results  
 - 🔁 **Maintain**: Supersedence for upgrades, uninstall flows, and rollback plan
 
 ---
 
-## 🗺️ Architecture / Flow
+## Architecture / Flow
 
 ```mermaid
 flowchart LR
@@ -39,7 +39,7 @@ flowchart LR
 
 ---
 
-## 📂 Repository layout
+## Repository layout
 
 ```
 .
@@ -67,7 +67,7 @@ flowchart LR
 
 ---
 
-## 🔧 Quick start
+## Quick start
 
 1. Place the vendor installer in `scripts/package/` and update `appinfo.json`.
 2. Run `scripts/package/build_package.ps1` to produce the `.intunewin`.
@@ -78,14 +78,14 @@ flowchart LR
 
 ---
 
-## ✅ Objectives & non‑objectives
+##  Objectives & non‑objectives
 
-- **Do:** provide production-ready docs, scripts, and structure you can adopt immediately.  
+- **Do:** provide redacted templates and validation steps; test in a non-production ring before rollout.  
 - **Don’t:** include real tenant data, secrets, or organization identifiers.
 
 ---
 
-## 📜 License & attribution
+## License & attribution
 
 - Content is provided as reference templates. Validate in a non‑production ring first.
 - Product names are trademarks of their respective owners.
